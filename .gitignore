@@ -1,5 +1,6 @@
 node_modules/
 database.sqlite
+.env
 DOCUMENTACION.txt
 TFM_Contenido_Completo.txt
 Documentacion del proyecto en modelo TFM.docx
